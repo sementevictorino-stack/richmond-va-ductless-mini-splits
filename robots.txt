@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://example.com/sitemap.xml
+
+# Disallow certain file types
+Disallow: *.ps1
+Disallow: *.md
+Disallow: /README.md
+Disallow: /generate-pages.ps1
+
+# Allow important files
+Allow: *.html
+Allow: *.css
+Allow: *.js
+Allow: *.jpg
+Allow: *.jpeg
+Allow: *.png
+Allow: *.gif
+Allow: *.svg
+Allow: *.webp
+
+# Crawl delay (optional - adjust as needed)
+Crawl-delay: 1
